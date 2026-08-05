@@ -1,0 +1,1320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body,
+button {
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.input::placeholder {
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+main {
+    padding-top: 50px;
+}
+
+#volunteer #head {
+    background-image: url(Images/africanwomen.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#login_signup,
+#volunteerform {
+    background-image: url(Images/streetimage.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+header {
+    display: flex;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-top: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    justify-content: space-between;
+}
+
+.mainhead {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0px;
+    z-index: 1;
+    transition: all 0.4s ease-in-out;
+}
+
+.headimage {
+    color: white;
+    height: 500px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 300px;
+    font-size: 20px;
+    font-family: 'Fira Sans', sans-serif;
+}
+
+.headimage .title {
+    font-size: 60px;
+    font-weight: 100;
+    color: orange;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    padding-left: 10px;
+}
+
+.headerdiv1 {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+}
+
+.headerdiv1 .phone {
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+
+.headerdiv1 .email {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+.headerdiv1 .location {
+    grid-column-start: 3;
+    grid-column-end: 4;
+}
+
+header #social-media :hover {
+    color: orange;
+}
+
+header a :hover {
+    color: orange;
+}
+
+.hline {
+    background-color: white;
+    padding: 0.5px;
+    margin-top: 10px;
+}
+
+nav a :hover {
+    color: orange;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+#thispage {
+    color: orange;
+    text-decoration: none;
+    padding-top: 35px;
+    padding-left: 25px;
+}
+
+nav .nav {
+    color: white;
+    text-decoration: none;
+    padding-top: 35px;
+    padding-left: 25px;
+}
+
+nav a .logo {
+    padding: 0px;
+    margin: 0px;
+}
+
+.navdiv1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#aboutus #head {
+    background-image: url(Images/Handteam.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#myprofile #head {
+    background-image: url(Images/profile.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+#contactus main {
+    display: flex;
+    flex-direction: column;
+
+}
+
+#contactus #head {
+    background-image: url(Images/contact.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#contactus #container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+#formcontactus {
+    width: 100%;
+    height: 500px;
+    background-color: #20212B;
+    margin-top: 5%;
+    text-align: left;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+}
+
+#contactus #container2 .title,
+#contactus #container3 .title {
+    color: #20212B;
+    font-size: 25px;
+    padding: 50px;
+}
+
+#container2 #social-media {
+    color: #20212B;
+    padding: 5px;
+    font-size: 20px;
+}
+
+#container2 #social-media :hover {
+    color: orange;
+
+}
+
+#contactus #container2 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    gap: 5%;
+    align-content: center;
+}
+
+#contactus #container2 .card {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    color: #20212B;
+}
+
+#contactus #container3 p {
+    width: 100%;
+    text-align: center;
+    color: #20212B;
+}
+
+#contactus #container3 iframe {
+    margin-top: 50px;
+    width: 100%;
+}
+
+#contactus #container3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    gap: 5%;
+    align-items: center;
+}
+
+#login_signup main,
+#volunteerform main {
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+}
+
+
+#login_signup form,
+#volunteerform form {
+    width: 450px;
+    text-align: left;
+    margin: 5px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+
+}
+
+#volunteerform form {
+    height: 850px;
+    opacity: 0.60;
+    margin-top: 100px;
+    background-color: #20212B;
+
+}
+
+#formsignup {
+    height: 700px;
+    opacity: 0.60;
+    margin-top: 100px;
+    background-color: #20212B;
+}
+
+#formlogin {
+    height: 500px;
+    opacity: 0.60;
+    background-color: #20212B;
+    margin-top: 100px;
+}
+
+#form3donation {
+    width: 40%;
+    background-color: #20212B;
+}
+
+#form2donation {
+    height: 400px;
+    width: 40%;
+    background-color: #20212B;
+}
+
+#form1donation {
+    height: 400px;
+    width: 40%;
+    background-color: #20212B;
+}
+
+.input {
+    border: 1px solid orange;
+    border-top: 5px;
+    border-right: 5px;
+    border-left: 5px;
+    background: none;
+    height: 30px;
+    width: 100%;
+    font-size: 18px;
+    color: white;
+}
+
+.input::placeholder {
+    color: white;
+
+}
+
+#login {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 100%;
+    font-size: 18px;
+}
+
+#login:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+#signup {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 100%;
+    font-size: 18px;
+}
+
+#signup:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+.next {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 100%;
+    font-size: 18px;
+    margin-top: 10px;
+
+
+}
+
+.buttondonatepage {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 100%;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.submit {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 100%;
+    font-size: 18px;
+    margin-top: 10px;
+
+}
+
+
+.buttondonatepage,
+.submit:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+.next:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+
+.submit:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+.Birthday {
+    border: 1px solid orange;
+    border-top: 5px;
+    border-right: 5px;
+    border-left: 5px;
+    background: none;
+    color: white;
+    height: 30px;
+    width: 100%;
+    font-size: 18px;
+}
+
+footer {
+    color: white;
+    font-size: 18px;
+    background-color: #20212B;
+    padding-top: 50px;
+    padding-right: 100px;
+    padding-left: 100px;
+    margin-top: 50px;
+}
+
+#footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 5%;
+}
+
+#footerend {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#footerend .hline {
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+#footerend .four {
+    margin-top: 2%;
+    margin-left: 2%;
+}
+
+#end {
+    display: flex;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    margin-left: 100px;
+    margin-right: 100px;
+    justify-content: space-between;
+}
+
+#footer h4 {
+    color: orange;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+#footer p,
+#footer a {
+    padding: 5px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+#footer .section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20%;
+}
+
+#footer .two a :hover {
+    color: orange;
+}
+
+footer #social-media {
+    color: white;
+    padding: 5px;
+}
+
+footer a :hover {
+    color: orange;
+}
+
+.question {
+    color: white;
+}
+
+.question:hover {
+    color: orange;
+}
+
+.questionbox {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Name {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+.questiongender {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 18px;
+}
+
+form .title,
+form .subtitle {
+    text-align: center;
+}
+
+#Country {
+    background-color: #20212B;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.container .text_title {
+    color: orange;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+.container .card {
+    display: flex;
+
+}
+
+.container .text {
+    background-color: #20212B;
+    font-size: 20px;
+    color: white;
+    padding-left: 90px;
+    padding-right: 90px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: justify;
+    width: 60%;
+    height: 500px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.one .image {
+    width: 40%;
+    height: 500px;
+    background-image: url(Images/volunteer.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.two .image {
+    width: 40%;
+    height: 500px;
+    background-image: url(Images/volunteer2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.three .image {
+    width: 40%;
+    height: 500px;
+    background-image: url(Images/Volunteer3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.five .image {
+    width: 40%;
+    height: 500px;
+    background-image: url(Images/world.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.container .four .text {
+    width: 100%;
+}
+
+.card .hline {
+    width: 30%;
+    background-color: white;
+    padding: 3.5px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.four .hline {
+    width: 16%;
+}
+
+.five .text {
+    padding-top: 150px;
+}
+
+.four .impact {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    align-content: center;
+    align-items: center;
+}
+
+.four .impact i {
+    font-size: 70px;
+    color: orange;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+#volunteer .maincontainer {
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.volunteertext {
+    padding: 80px;
+    background-color: #20212B;
+    color: white;
+    display: flex;
+    height: 450px;
+    font-size: 18px;
+}
+
+.volunteertext .text {
+    width: 50%;
+    margin: 20px;
+    margin-right: 40px;
+    text-align: justify;
+}
+
+.volunteertext .text .text_title,
+.maincontainer .card .text_title {
+    color: orange;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+
+.volunteertext .image {
+    background-image: url(Images/children.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 50%;
+}
+
+.volunteeropp,
+.poverty,
+.programs,
+.donatenow {
+    color: white;
+    background-color: orange;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 50px;
+    font-size: 15px;
+
+}
+
+.maincontainer .card {
+    background-color: #20212B;
+    font-size: 18px;
+    color: white;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    width: 100%;
+    height: 500px;
+    margin-bottom: 100px;
+    display: flex;
+    text-align: justify;
+    justify-content: space-evenly;
+
+}
+
+.maincontainer .one .imagevol {
+    width: 40%;
+    background-image: url(Images/bus.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.description {
+    width: 60%;
+    margin-left: 50px;
+}
+
+.maincontainer .two .imagevol {
+    width: 40%;
+    background-image: url(Images/food.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.maincontainer .three .imagevol {
+    width: 40%;
+    background-image: url(Images/painting.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.maincontainer .four .imagevol {
+    width: 40%;
+    background-image: url(Images/photographer.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.maincontainer .five .imagevol {
+    width: 40%;
+    background-image: url(Images/teaching.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.maincontainer .card button {
+    margin-top: 30px;
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 20%;
+    font-size: 18px;
+
+}
+
+.maincontainer .card button:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+#volunteerform form #Message1 {
+    height: 70px;
+}
+
+#volunteerform form #Message2 {
+    height: 50px;
+}
+
+#volunteerform form .title,
+#login_signup form .title {
+    color: orange;
+    padding-bottom: 15px;
+}
+
+
+#home .headimage {
+    color: white;
+    height: 500px;
+    font-size: 20px;
+
+}
+
+.poverty {
+    margin-bottom: 10px;
+
+}
+
+.povertyanswer {
+    color: white;
+    background-color: #20212B;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 100px;
+    padding: 50px;
+    font-size: 18px;
+
+}
+
+#home main {
+    margin-left: 100px;
+    margin-right: 100px;
+    flex-direction: column;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#shelter:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+#healthyfood:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+#education:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+#water:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+#medical:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+
+#clothes:hover::after {
+    content: attr(data-hover);
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+#shelter:hover {
+    font-size: 0px;
+}
+
+
+#healthyfood:hover {
+    font-size: 0px;
+}
+
+
+#education:hover {
+    font-size: 0px;
+}
+
+
+#water:hover {
+    font-size: 0px;
+}
+
+#medical:hover {
+    font-size: 0px;
+}
+
+
+#clothes:hover {
+    font-size: 0px;
+}
+
+.human_needs i:hover {
+    color: orange;
+    filter: brightness(80%);
+}
+
+.video {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.program_cards,
+.program_images {
+    display: flex;
+    justify-content: space-between;
+}
+
+.program_cards .card {
+    background-color: #20212B;
+    margin: 20px;
+    padding: 50px;
+    text-align: justify;
+    width: 33.33%;
+    color: white;
+}
+
+.program_cards .title {
+    color: orange;
+    font-size: 25px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.program_images .image {
+    margin: 20px;
+    width: 33.33%;
+    padding: 100px;
+
+}
+
+.program_images .one {
+    background-image: url(Images/education.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+
+}
+
+.program_images .two {
+    background-image: url(Images/healthcare.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.program_images .three {
+    background-image: url(Images/aid.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.human_needs i {
+    color: #20212B;
+    font-size: 70px;
+}
+
+.human_needs i:hover {
+    color: orange;
+    filter: brightness(80%);
+}
+
+.human_needs {
+    justify-content: space-between;
+    height: 100%;
+    background-color: orange;
+    text-align: center;
+    color: white;
+}
+
+.human_needs p {
+    padding-top: 10px;
+}
+
+.human_needs .human_needs_row {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+
+}
+
+.human_needs_row div {
+    padding: 30px;
+}
+
+
+.donatenow button {
+    background-color: orange;
+    border: 2px solid #20212B;
+    color: white;
+    height: 40px;
+    width: 20%;
+    font-size: 18px;
+    margin-top: 30px;
+
+}
+
+.donatenow button:hover {
+    background-color: #20212B;
+    opacity: 0.60;
+}
+
+
+#donate #head {
+    background-image: url(Images/poorfamilywithbananas.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#donate main {
+    background-color: white;
+    padding-top: 90px;
+    padding-bottom: 90px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#donate form {
+    width: 400px;
+    text-align: left;
+    margin: 5px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: white;
+}
+
+.donatebutton {
+    background: none;
+    border: 2px solid orange;
+    color: white;
+    height: 40px;
+    width: 33.333%;
+    font-size: 15px;
+}
+
+.donatebutton:hover {
+    background: orange;
+    opacity: 0.60;
+}
+
+#otheramount {
+    width: 66.666%;
+    margin-bottom: 10px;
+}
+
+.amount {
+    display: flex;
+    gap: 2%;
+    margin: 2%;
+}
+
+#donatetype {
+    display: flex;
+    gap: 2%;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#donatetype button {
+    width: 50%;
+}
+
+.donation {
+    background-image: url(Images/changetheworld.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.60;
+    height: 400px;
+    width: 60%;
+    color: white;
+    margin: 5px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.donation .title,
+.donation .subtitle {
+    color: orange;
+    text-align: left;
+}
+
+.donation .title {
+    font-size: 20px;
+
+}
+
+.phase {
+    text-align: left;
+    font-size: 20px;
+    color: white;
+    padding-bottom: 20px;
+
+}
+
+@media screen and (max-width: 450px) {
+
+    #donate body {
+        margin: 0px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    #donate main {
+        padding-right: 5px;
+        padding-left: 5px;
+        flex-wrap: wrap;
+    }
+
+    .donation {
+        width: 100%;
+    }
+
+    #form1donation {
+        width: 100%;
+
+    }
+
+    #footer {
+        flex-direction: column;
+        width: 100%;
+        margin: 0px;
+    }
+
+    footer {
+        width: 100%;
+        padding-left: 10px;
+        margin: 0px;
+        padding-right: 0px;
+    }
+
+    .section {
+        margin-bottom: 30px;
+
+    }
+
+    #end {
+        flex-direction: column;
+        margin: 5px;
+        text-align: center;
+    }
+
+    #head {
+        width: 100%;
+    }
+
+    header {
+        display: none;
+    }
+
+    .mainhead .hline {
+        display: none;
+    }
+
+    nav {
+        margin: 10px;
+
+    }
+
+    .navdiv1 {
+        display: none;
+    }
+
+    .headimage {
+        padding-left: 10px;
+        padding-top: 300px;
+    }
+
+    .headimage .title {
+        font-size: 30px
+    }
+
+    .headimage p {
+        font-size: 10px
+    }
+
+    #footerend .hline {
+        width: 100%;
+    }
+
+    #contactus body {
+        margin: 0px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    #contactus main {
+        padding-right: 5px;
+        padding-left: 5px;
+        flex-wrap: wrap;
+    }
+
+    #contactus #container2,
+
+    #contactus #container3 {
+        flex-wrap: wrap;
+        margin: 5px;
+    }
+
+    #contactus #container {
+        margin: 5px;
+
+    }
+}
+
+@media screen and (max-width: 1200px) {
+
+    #footer {
+        flex-wrap: wrap;
+    }
+
+
+    footer {
+        width: 100%;
+        padding-left: 20px;
+        margin: 0px;
+        padding-right: 20px;
+    }
+
+    .section {
+        margin-bottom: 30px;
+
+    }
+
+    #end {
+        flex-direction: column;
+        margin: 20px;
+        text-align: center;
+    }
+
+    #head {
+        width: 100%;
+    }
+
+    header {
+        display: none;
+    }
+
+    .mainhead .hline {
+        display: none;
+    }
+
+    nav {
+        margin: 20px;
+
+    }
+
+    .navdiv1 {
+        display: none;
+    }
+
+    .headimage {
+
+        padding-left: 20px;
+        padding-top: 300px;
+
+    }
+
+    #footerend .hline {
+        width: 100%;
+    }
+
+    #donate body {
+        margin: 0px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #donate main {
+        padding-right: 20px;
+        padding-left: 20px;
+
+    }
+
+    #contactus body {
+        margin: 0px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #contactus main {
+
+        padding-right: 20px;
+        padding-left: 20px;
+
+    }
+
+    #contactus #container3 {
+        margin-top: 10px;
+    }
+
+    #contactus #container2 {
+        flex-wrap: wrap;
+
+
+    }
+
+}
